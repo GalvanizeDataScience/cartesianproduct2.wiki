@@ -1,4 +1,4 @@
-Injecting the value of the token into the code can be somewhat tricky. You might be tempted to hardcode it, but this prohibits you from sharing the code. A better solution is to use an environment variable. 
+Injecting the value of the token into the code can be somewhat tricky. You might be tempted to hardcode it, but this prohibits you from sharing the code. This is not an issue being our project/repo private. Nonetheless, a better practice is to use an environment variable. 
 
 ## Environment Variables
 Environment variables are a set of variables present in your terminal session that are accessible to all processes running in that session. To get a list of the current environment variables, type the following on your terminal:
