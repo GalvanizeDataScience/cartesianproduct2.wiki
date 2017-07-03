@@ -10,7 +10,16 @@ PWD=/Users/jaimealmeida
 SHELL=/bin/zsh
 ...
 ```
-You can add a variable by doing:
+
+### Setting Variable
+You can add a variable by doing:            
 ` export PLUMETOKEN="..." `
 
-We would be able to access PLUMETOKEN from our Scala code
+### Retrieving Variable from Scala
+We would be able to access PLUMETOKEN from our Scala code with something like:
+```
+  lazy val token:Option[String] = sys.env.get("PLUMETOKEN") orElse {
+    println("No token found. Check how to set it up at https://github.com/zipfian/cartesianproduct2/wiki/TOKEN")
+    None
+  }
+```
