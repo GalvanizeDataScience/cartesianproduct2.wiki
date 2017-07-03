@@ -15,6 +15,12 @@ SHELL=/bin/zsh
 You can add a variable by doing:            
 ` export PLUMETOKEN="..." `
 
+### Setting Variable in IntelliJ
+In Run > Edit Configurations... you can add the variable in the same context IntelliJ executes your code.
+![](https://raw.githubusercontent.com/gth158a/experience/master/intellij/images/run-configs.png)
+
+![Environment Variable ](https://raw.githubusercontent.com/gth158a/experience/master/intellij/images/env-variable.png)
+
 ### Retrieving Variable from Scala
 We would be able to access PLUMETOKEN from our Scala code with something like:
 ``` scala
@@ -23,8 +29,3 @@ We would be able to access PLUMETOKEN from our Scala code with something like:
     None
   }
 ```
-### Setting Variable in IntelliJ
-In Run > Edit Configurations... you can add the variable in the same context IntelliJ executes your code.
-![](https://raw.githubusercontent.com/gth158a/experience/master/intellij/images/run-configs.png)
-
-![Environment Variable ](https://raw.githubusercontent.com/gth158a/experience/master/intellij/images/env-variable.png)
