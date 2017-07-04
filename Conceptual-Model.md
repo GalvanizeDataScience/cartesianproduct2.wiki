@@ -1,7 +1,7 @@
 # Planet --- Satellite Imagery Conceptual Model
-![Planet Conceptual Model](https://ibb.co/c8VVcv)
+![Planet Conceptual Model](https://image.ibb.co/mXnnPa/planet.png)
 
 
 # Waze --- Road Conditions Conceptual Model
 
-![Waze Conceptual Model](https://ibb.co/kBbQAF)
+![Waze Conceptual Model](https://image.ibb.co/esWE4a/waze.png)
