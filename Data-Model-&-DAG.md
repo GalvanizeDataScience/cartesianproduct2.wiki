@@ -1,0 +1,5 @@
+![](https://storage.googleapis.com/cartesianproduct2assets/dataModel_dag1.png)
+![](https://storage.googleapis.com/cartesianproduct2assets/dataModel_dag2.png)
+![](https://storage.googleapis.com/cartesianproduct2assets/dataModel_dag3.png)
+![](https://storage.googleapis.com/cartesianproduct2assets/dataModel_dag4.png)
+![](https://storage.googleapis.com/cartesianproduct2assets/dataModel_dag5.png)
