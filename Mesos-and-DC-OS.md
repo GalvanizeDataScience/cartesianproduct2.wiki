@@ -40,8 +40,8 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
     cluster_name: cluster_name
     scopes: "default=https://www.googleapis.com/auth/cloud-platform"
     dcos_installer_filename: dcos_generate_config.sh
-    dcos_installer_download_path: "https://downloads.dcos.io/dcos/stable/commit/0ce03387884523f02624d3fb56c7fbe2e06e181b/{{ dcos_installer_filename
- }}"
+    dcos_installer_download_path: "https://downloads.dcos.io/dcos/stable/commit/0ce03387884523f02624d3fb56c7fbe2e06e181b/{{ 
+    dcos_installer_filename }}"
     home_directory: "/home/{{ login_name }}"
     downloads_from_bootstrap: 2
     dcos_bootstrap_container: dcosinstaller
