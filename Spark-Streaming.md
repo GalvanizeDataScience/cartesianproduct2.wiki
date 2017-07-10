@@ -1,0 +1,1 @@
+[CLICK HERE](https://storage.googleapis.com/cartesianproduct2assets/SparkStreaming.pdf) to learn more about spark streaming and structured streaming.  
