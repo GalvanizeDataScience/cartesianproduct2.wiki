@@ -46,4 +46,6 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
     downloads_from_bootstrap: 2
     dcos_bootstrap_container: dcosinstaller
 
-END
+Other Resources:
+
+* [Mesosphere's fork of killrweather](https://github.com/mesosphere/killrweather)
