@@ -46,6 +46,14 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
     downloads_from_bootstrap: 2
     dcos_bootstrap_container: dcosinstaller
 
+### Running DCOS Locally and Executing on Google Cloud
+
+In the bootstrap node, run `dcos auth login` and work through the directions.  Once you're setup to run dcos commands locally that execute on the cloud, run the following:
+
+    dcos package install cassandra
+    dcos package install spark
+    dcos package install kafka
+
 Other Resources:
 
 * [Mesosphere's fork of killrweather](https://github.com/mesosphere/killrweather)
