@@ -24,10 +24,10 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
     bootstrap_public_ip: 10.142.0.5
     zone: us-east1-b
     master_boot_disk_size: 10
-    master_machine_type: n1-standard-2
+    master_machine_type: n1-standard-8
     master_boot_disk_type: pd-standard
     agent_boot_disk_size: 10
-    agent_machine_type: n1-standard-2
+    agent_machine_type: n1-standard-8
     agent_boot_disk_type: pd-standard
     agent_instance_type: "MIGRATE"
     agent_type: private
