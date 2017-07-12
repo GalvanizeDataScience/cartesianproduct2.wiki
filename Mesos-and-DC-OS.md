@@ -46,6 +46,11 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
     downloads_from_bootstrap: 2
     dcos_bootstrap_container: dcosinstaller
 
+### Starting the Master and Agent Nodes
+
+In the bootstrap node in the `dcos-gce` directory you can start the master node with `ansible-playbook -i hosts install.yml`.  You can start the agents using `ansible-playbook -i hosts add_agents.yml --extra-vars "start_id=0001 end_id=0006 agent_type=private"`
+
+
 ### Running DCOS Locally and Executing on Google Cloud
 
 In the bootstrap node, run `dcos auth login` and work through the directions.  Once you're setup to run dcos commands locally that execute on the cloud, run the following:
