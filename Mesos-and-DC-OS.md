@@ -48,17 +48,34 @@ The crux of the configuration is in the `hosts` and `group_vars/all` files of th
 
 ### Starting the Master and Agent Nodes
 
-In the bootstrap node in the `dcos-gce` directory you can start the master node with `ansible-playbook -i hosts install.yml`.  You can start the agents using `ansible-playbook -i hosts add_agents.yml --extra-vars "start_id=0001 end_id=0006 agent_type=private"`
-
+In the bootstrap node in the `dcos-gce` directory you can start the master node with `ansible-playbook -i hosts install.yml`.  You can start the agents using `ansible-playbook -i hosts add_agents.yml --extra-vars "start_id=0001 end_id=0006 agent_type=private"`.  You can change the `end_id` to spin up more resources.
 
 ### Running DCOS Locally and Executing on Google Cloud
 
-In the bootstrap node, run `dcos auth login` and work through the directions.  Once you're setup to run dcos commands locally that execute on the cloud, run the following:
+In the bootstrap node, run `dcos auth login` and work through the directions.  [See the directions here.](https://dcos.io/docs/1.9/cli/install/)  Once you're setup to run dcos commands locally that execute on the cloud, run the following:
 
     dcos package install cassandra
     dcos package install spark
     dcos package install kafka
 
-Other Resources:
+There can be some challenges with using the command line tools so you can also install packages using the GUI (under universe -> packages).
 
-* [Mesosphere's fork of killrweather](https://github.com/mesosphere/killrweather)
+### Where I got stuck
+
+I tried to follow [Mesosphere's fork of killrweather](https://github.com/mesosphere/killrweather) to deploy the app.  Similar to Mesosphere's work, I created a file named `marathon-tables.json` that I ran using `dcos marathon app add ./marathon-tables.json`.  This file looks as follows:
+
+    {
+        "id": "/cartesianproduct2/tables",
+        "container": {
+            "type": "DOCKER",
+            "docker": {
+                "image": "spotify/cassandra",
+                "network": "HOST"
+            }
+        },
+        "cmd": "wget https://gist.githubusercontent.com/conorbmurphy/bf4d6b2b10eb7ea1652b33518379bb41/raw/4c9e2bba9422883c1a550a9997ce2445b41e03b2/cassandra_tables.cql && /usr/bin/cqlsh -e \"source 'cassandra_tables.cql';\" <????> <???> && sleep 99999999",
+        "cpus": 0.1,
+        "mem": 256.0
+    }
+
+The challenge lies in the question marks above.  I would get a connection error in the error logs of this service.  I reached out to Mesosphere about this issue and have not yet received a response
