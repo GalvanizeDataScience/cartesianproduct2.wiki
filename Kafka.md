@@ -14,3 +14,8 @@ you would need an application system that can write data to Kafka cluster. Such 
 Chapter 3. Deep Dive into Kafka Producers
 
 + Scala: Guide for Data Science Professionals. By Pascal Bugnion, Arun Manivannan, Patrick R. Nicolas (February 2017). Chapter 7. Using Spark as an ETL tool.
+
+---
+
+# Multi-Broker Kafka:
+[CLICK HERE](https://docs.google.com/presentation/d/1m9x38VnUdy7Yk3CEl6YCLd9lZWGvF3AVmgEV3HtExks/edit?usp=sharing) to learn more about how to set up a multi-broker Kafka cluster.  
