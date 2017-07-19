@@ -1,4 +1,3 @@
-# Spark Streaming
 Spark Streaming is used in the "cartesian-kafka_spark" subproject to create the Cassandra table "plume.pollution_data_by_geo".
 
 Within the subproject, the code "SparkStreaming.scala" does the following:
