@@ -18,6 +18,7 @@ Ensure that you have the following software on your local machine/VM:
     - IntelliJ (Ultimate version only for Play support)
 
 To Launch the app, navigate to the `cartesian_webapp` folder within this repo after you have cloned and d/l-ed to your local machine:
+
 `$ cd cartesianproduct2/play_frontend/src/main/scala/cartesian_webapp`
 
 Then execute `activator run` and open a browser to [http://localhost:9000](http://localhost:9000) to see the app running locally.
