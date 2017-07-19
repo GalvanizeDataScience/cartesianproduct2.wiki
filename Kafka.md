@@ -41,6 +41,11 @@ where:
 
 > For additional information about Kafka, Plume API or Plume token check the [WIKI](https://github.com/zipfian/cartesianproduct2/wiki)
 
+Output
+If all is working, you should see the following output:
+![IntelliJ Producer Output ](https://raw.githubusercontent.com/gth158a/experience/master/kafka/images/intellij_producer_output.png)
+![Terminal Kafka Consumer Output ](https://raw.githubusercontent.com/gth158a/experience/master/kafka/images/kafka_consumer_output.png)
+
 # Resources:
 
 + Apache Kafka - Building Data Streaming Applications. By Manish Kumar, Chanchal Singh (September 2017).
