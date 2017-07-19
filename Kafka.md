@@ -1,12 +1,12 @@
-Add information about different APIs.
-Add Links to documentation.
+![](https://raw.githubusercontent.com/gth158a/experience/master/kafka/images/kafka%20architecture.png)
 
-Elaborate on Kafka Producer structure.
-
-Add details on Kafka Connect.
-
-Kafka producers. Kafka can be used as a message queues or as a message bus or as a data storage system. 
+<b>Kafka producers</b>. Kafka can be used as a message queues or as a message bus or as a data storage system. 
 you would need an application system that can write data to Kafka cluster. Such system is called as Producers. As the name suggests, they are the source or producers of messages for Kafka topics. Kafka producers publish messages as per Kafka protocols defined by the makers of Kafka.
+
+<b>Kafka Consumers</b> reads messages from brokers.
+Consumers maintains its state with the help of Zookeepers since Kafka brokers are stateless.
+This design helps in scaling Kafka well. Consumer offset value is maintained by Zookeeper.
+The consumer maintains how many messages have been consumed by it using partition offset. It ultimately acknowledges that message offset to Zookeeper. It means that the consumer has consumed all prior messages.
 
 # Resources:
 
